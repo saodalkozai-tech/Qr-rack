@@ -1,0 +1,9 @@
+.git
+.firebase
+.local
+.config
+dev_server_err.log
+dev_server_out.log
+npm-debug.log*
+Dockerfile*
+docker-compose*.yml
